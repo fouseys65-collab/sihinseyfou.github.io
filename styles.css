@@ -1,0 +1,74 @@
+body {
+font-family: 'Times New Roman', Times, serif sans-serif;
+    margin: 0;
+    background: #f7f8fa;
+    color: #222;
+}
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 16px rgba(0,0,0,0.11);
+    padding: 40px;
+}
+header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+#headshot {
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    margin-right: 32px;
+    object-fit: cover;
+    border: 3px solid #0A6EBD;
+}
+#name {
+    font-size: 2em;
+    margin: 0;
+}
+#contact {
+    margin: 8px 0 0 0;
+    font-size: 1em;
+}
+section {
+    margin-bottom: 24px;
+}
+h2 {
+    color: #2666CF;
+    margin-bottom: 10px;
+}
+ul {
+    padding-left: 20px;
+}
+
+#timeline {
+    margin-top: 10px;
+}
+.timeline-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.timeline-entry {
+    padding: 12px;
+    background: #eef4fd;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(26,42,90,0.10);
+    cursor: pointer;
+    transition: background .15s;
+}
+.timeline-entry.active {
+    background: #c6e7ff;
+    border-left: 4px solid #2666CF;
+}
+.timeline-details {
+    margin-top: 8px;
+    font-size: 0.95em;
+    color: #333;
+    display: none;
+}
+.timeline-entry.active .timeline-details {
+    display: block;
